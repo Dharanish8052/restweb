@@ -556,7 +556,6 @@ body {
 
 
 ## OUTPUT:
-
 ![alt text](<Screenshot 2026-12-02 201228.png>)
 ![alt text](<Screenshot 2026-12-02 201252.png>)
 ![alt text](<Screenshot 2026-12-02 201311.png>)
